@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Jupyter / Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# Downloaded data and trained models (recreated by running the notebook)
+data/
+models/
+
+# Editor settings
+.vscode/

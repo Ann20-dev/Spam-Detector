@@ -1,0 +1,8 @@
+# Versions used to produce the results in README.md (Python 3.11+ required by pandas 3).
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+matplotlib==3.11.2
+joblib==1.6.0
+# Kernel for running the notebook in VS Code; add `jupyter` to use the browser interface.
+ipykernel==7.4.0
