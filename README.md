@@ -45,6 +45,15 @@ Test set (1,115 messages, 150 spam), each model at its tuned threshold:
 
 The notebook covers these points in more detail.
 
+## What I learned
+
+- **A high score can be a sign of a mistake.** My first version used a random 80/20 split and reported 98.7% accuracy. I then found that the dataset is full of repeated messages and spam templates, so the model was partly being tested on messages it had already seen. Grouping near-duplicates before splitting made the evaluation honest.
+- **Accuracy hid the real problem.** A model that never predicts spam is 86.5% accurate. Switching to precision and recall made me think about which mistake actually matters to a user.
+- **The threshold is a decision, not a default.** Choosing "at least 95% precision" forced me to state the cost of errors explicitly, and checking it on the test set showed the choice held up.
+- **Simple models are hard to beat.** Naive Bayes matched logistic regression, and my hand-made features fixed one type of error while causing another. Without confidence intervals I would have over-read small differences.
+
+I used an AI coding assistant to help refactor the notebook. I reviewed every change and re-ran the experiments to make sure I understood each decision.
+
 ## Repository
 
 | Path | Contents |
